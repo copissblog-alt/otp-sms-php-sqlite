@@ -1,0 +1,24 @@
+{
+    "name": "copissblog-alt/otp-sms-php-sqlite",
+    "description": "SMS one-time codes in PHP + SQLite for Saudi sites: hashed codes, tries/cooldown/daily/IP limits, race-safe, CST-compliant message with WebOTP autofill",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "otp",
+        "sms",
+        "php",
+        "sqlite",
+        "saudi",
+        "webotp",
+        "2fa"
+    ],
+    "homepage": "https://github.com/copissblog-alt/otp-sms-php-sqlite",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Qeeid\\Otp\\": "src/"
+        }
+    }
+}
